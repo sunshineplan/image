@@ -1,5 +1,5 @@
 module golang.org/x/image
 
-go 1.12
+go 1.25.0
 
-require golang.org/x/text v0.3.6
+require golang.org/x/text v0.39.0
